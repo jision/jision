@@ -65,7 +65,7 @@ repos: 47
 open_to_work: true
 ```
 
-> *"Your prompts deserve the same respect as your code."*
+> *"Stop picking frameworks, start classifying workflows."*
 
 </td>
 <td width="50%" valign="top">
@@ -276,7 +276,7 @@ open_to_work: true
 ---
 
 <sub>
-  <strong>Last updated:</strong> December 07, 2026 03:57 UTC<br>
+  <strong>Last updated:</strong> December 07, 2026 14:43 UTC<br>
   Built with Python &amp; Jinja2 &middot; Auto-updated by <a href="https://github.com/jision/jision/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a> every hour
 </sub>
 
