@@ -65,7 +65,7 @@ repos: 47
 open_to_work: true
 ```
 
-> *"Stop picking frameworks, start classifying workflows."*
+> *"Complexity is the enemy of reliability."*
 
 </td>
 <td width="50%" valign="top">
@@ -208,6 +208,25 @@ open_to_work: true
   </picture>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+
+## ⚡ &nbsp;Recent Activity
+
+<details>
+<summary>&nbsp;<b>Show last 1 events</b>&nbsp; <sup>(click to expand)</sup></summary>
+<br>
+
+<table>
+<tr><th>🎯</th><th>Activity</th><th>Repository</th><th>When</th></tr>
+<tr>
+  <td align="center">📌</td>
+  <td>Pushed to `main`</td>
+  <td><a href="https://github.com/jision/interview-labs"><code>jision/interview-labs</code></a></td>
+  <td><sub>18 hours ago</sub></td>
+</tr>
+</table>
+
+</details>
 
 <!-- ═══════════════════════════════════════════════════════ -->
 
@@ -276,7 +295,7 @@ open_to_work: true
 ---
 
 <sub>
-  <strong>Last updated:</strong> December 29, 2026 19:33 UTC<br>
+  <strong>Last updated:</strong> December 30, 2026 01:06 UTC<br>
   Built with Python &amp; Jinja2 &middot; Auto-updated by <a href="https://github.com/jision/jision/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a> every hour
 </sub>
 
