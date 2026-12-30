@@ -213,7 +213,7 @@ open_to_work: true
 ## ⚡ &nbsp;Recent Activity
 
 <details>
-<summary>&nbsp;<b>Show last 2 events</b>&nbsp; <sup>(click to expand)</sup></summary>
+<summary>&nbsp;<b>Show last 3 events</b>&nbsp; <sup>(click to expand)</sup></summary>
 <br>
 
 <table>
@@ -222,7 +222,13 @@ open_to_work: true
   <td align="center">📌</td>
   <td>Pushed to `main`</td>
   <td><a href="https://github.com/jision/interview-labs"><code>jision/interview-labs</code></a></td>
-  <td><sub>2 hours ago</sub></td>
+  <td><sub>1 day ago</sub></td>
+</tr>
+<tr>
+  <td align="center">📌</td>
+  <td>Pushed to `main`</td>
+  <td><a href="https://github.com/jision/interview-labs"><code>jision/interview-labs</code></a></td>
+  <td><sub>10 hours ago</sub></td>
 </tr>
 <tr>
   <td align="center">📌</td>
@@ -301,7 +307,7 @@ open_to_work: true
 ---
 
 <sub>
-  <strong>Last updated:</strong> December 30, 2026 08:54 UTC<br>
+  <strong>Last updated:</strong> December 30, 2026 16:46 UTC<br>
   Built with Python &amp; Jinja2 &middot; Auto-updated by <a href="https://github.com/jision/jision/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a> every hour
 </sub>
 
