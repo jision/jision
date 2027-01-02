@@ -65,7 +65,7 @@ repos: 47
 open_to_work: true
 ```
 
-> *"Complexity is the enemy of reliability."*
+> *"We solved release engineering for code twenty years ago. We forgot to solve it for AI."*
 
 </td>
 <td width="50%" valign="top">
@@ -307,7 +307,7 @@ open_to_work: true
 ---
 
 <sub>
-  <strong>Last updated:</strong> January 01, 2027 23:08 UTC<br>
+  <strong>Last updated:</strong> January 02, 2027 04:30 UTC<br>
   Built with Python &amp; Jinja2 &middot; Auto-updated by <a href="https://github.com/jision/jision/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a> every hour
 </sub>
 
