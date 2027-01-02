@@ -61,11 +61,11 @@
 name: prasenjit chowdhury
 role: Data & AI Architect
 from: GitHub since 2013
-repos: 47
+repos: 48
 open_to_work: true
 ```
 
-> *"The best architecture is the one you don't notice."*
+> *"The best time to refactor was yesterday. The second best time is now."*
 
 </td>
 <td width="50%" valign="top">
@@ -185,7 +185,7 @@ open_to_work: true
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Public_Repos-47-58a6ff?style=flat-square&logo=github&logoColor=white" alt="Repos">
+<img src="https://img.shields.io/badge/Public_Repos-48-58a6ff?style=flat-square&logo=github&logoColor=white" alt="Repos">
 <img src="https://img.shields.io/github/followers/jision?label=Followers&style=flat-square&logo=github&logoColor=white&color=58a6ff" alt="Followers">
 <img src="https://img.shields.io/badge/Following-7-58a6ff?style=flat-square&logo=github&logoColor=white" alt="Following">
 
@@ -222,7 +222,7 @@ open_to_work: true
   <td align="center">📌</td>
   <td>Pushed to `main`</td>
   <td><a href="https://github.com/jision/interview-labs"><code>jision/interview-labs</code></a></td>
-  <td><sub>3 days ago</sub></td>
+  <td><sub>4 days ago</sub></td>
 </tr>
 <tr>
   <td align="center">📌</td>
@@ -307,7 +307,7 @@ open_to_work: true
 ---
 
 <sub>
-  <strong>Last updated:</strong> January 02, 2027 11:54 UTC<br>
+  <strong>Last updated:</strong> January 02, 2027 17:48 UTC<br>
   Built with Python &amp; Jinja2 &middot; Auto-updated by <a href="https://github.com/jision/jision/blob/main/.github/workflows/update-readme.yml">GitHub Actions</a> every hour
 </sub>
 
